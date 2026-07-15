@@ -1,0 +1,5 @@
+﻿"firstname,lastname,totalprice,depositpaid,checkin,checkout,needs"
+"John,Doe,250,true,2026-08-01,2026-08-05,Breakfast"
+"Jane,Smith,350,false,2026-09-01,2026-09-05,Lunch"
+"Ali,Khan,500,true,2026-10-10,2026-10-12,None"
+"Sara,Lee,400,false,2026-11-01,2026-11-04,Dinner"
